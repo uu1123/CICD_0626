@@ -41,7 +41,7 @@ jobs:
         run: |
           docker build -t ${{ secrets.DOCKER_USERNAME }}/app:latest .
     
-      # Step 7: Push Docker image
+      # Step 7: Push Docker imag
       - name: Push Docker Image
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
