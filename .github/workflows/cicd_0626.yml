@@ -27,4 +27,4 @@ jobs:
 
   # Step 4: Run automated tests
       - name: Run tests
-        run: python -m pytest -v test_app.py
+        run: python -m pytest -v test_login.py
